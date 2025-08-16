@@ -1,0 +1,70 @@
+# =========================
+# 通用系统/IDE 生成的文件
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Linux
+*~
+.nfs*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# Node / 前端常见
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+pnpm-lock.yaml
+.npm
+.yarn-integrity
+.next/
+.nuxt/
+dist/
+build/
+.cache/
+.parcel-cache/
+*.tsbuildinfo
+.vite/
+
+# =========================
+# Python / Jupyter / 机器学习
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.ipynb_checkpoints/
+.mlruns/
+.mlflow/
+
+# =========================
+# 通用日志 & 缓存
+# =========================
+*.log
+*.tmp
+*.temp
+.cache/
